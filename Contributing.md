@@ -1,0 +1,1 @@
+We're using the [git-flow model] (http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/), so development is happening in the `develop` branch. Please direct your pull requests there :smiley: 
