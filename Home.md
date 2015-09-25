@@ -11,17 +11,17 @@ Find out whether JournalTouch is right for your library, see how others are usin
 
 - TODO
 
-##### Librarian Logistics
+#### Librarian Logistics
 What types of information or metadata are required to display a journal in JournalTouch, and how to format it correcty so the software can ingest it without hiccups.
 
 - TODO
 
-##### Installation & Operations
+#### Installation & Operations
 How to install, configure and run JournalTouch
 
 - [Installation & Setup](https://github.com/bibliocoll/JournalTouch/wiki/Installation-&-Setup)
 
-##### Nuts, Bolts & Duct Tape
+#### Nuts, Bolts & Duct Tape
 Technical documentation, working principles, tips and tricks
 
 - [Contributing](https://github.com/bibliocoll/JournalTouch/wiki/Contributing)
