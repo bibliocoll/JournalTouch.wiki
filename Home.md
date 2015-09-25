@@ -20,9 +20,11 @@ What types of information or metadata are required to display a journal in Journ
 How to install, configure and run JournalTouch
 
 - [Installation & Setup](https://github.com/bibliocoll/JournalTouch/wiki/Installation-&-Setup)
+- TODO
 
 #### Nuts, Bolts & Duct Tape
 Technical documentation, working principles, tips and tricks
 
 - [Contributing](https://github.com/bibliocoll/JournalTouch/wiki/Contributing)
 - [Shoulders of Giants](https://github.com/bibliocoll/JournalTouch/wiki/Shoulders-of-Giants)
+- TODO
