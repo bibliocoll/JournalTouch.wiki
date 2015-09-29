@@ -13,7 +13,7 @@ Find out whether JournalTouch is right for your library, see how others are usin
 
 #### Librarian Logistics
 What types of information or metadata are required to display a journal in JournalTouch, and how to format it correcty so the software can ingest it without hiccups.
-
+- [How to get journals displayed](https://github.com/bibliocoll/JournalTouch/wiki/How-to-get-journals-displayed)
 - TODO
 
 #### Installation & Operations
