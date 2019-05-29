@@ -39,7 +39,7 @@ already included:
 
 # Live Demo
 
-Try here: http://www.coll.mpg.de/bib/jtdemo-public/
+(no longer available)
 
 # Installation & Setup
 
